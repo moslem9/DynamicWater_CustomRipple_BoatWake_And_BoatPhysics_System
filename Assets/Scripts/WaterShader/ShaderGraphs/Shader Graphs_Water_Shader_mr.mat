@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7717575332776834372
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 9
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Shader Graphs_Water_Shader_mr
+  m_Shader: {fileID: -6465566751694194690, guid: 48bc9b6b21686434495b178f4206695f, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _ALPHAPREMULTIPLY_ON
+  - _SURFACE_TYPE_TRANSPARENT
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Deep_Opacity: 0.9
+    - _Depth_Contrast: 0.78
+    - _Depth_End: 6.55
+    - _Depth_Start: 0
+    - _Foam_Cutoff: 0.6
+    - _Foam_Scale: 200
+    - _Foam_Speed: 0.01
+    - _Intersection_Distance: 1.96
+    - _Intersection_Strength: 1.04
+    - _Noise_Amplitude: 0.01
+    - _Noise_Scale: 3
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _Reflection_Strength: 0.295
+    - _Refraction_Strength: 0.15
+    - _RippleAmplitude: 0.45
+    - _RippleDecay: 0.1
+    - _RippleFrequency: 8
+    - _RippleLifetime: 10
+    - _RippleSpeed: 2
+    - _RippleWidth: 1.2
+    - _Shallow_Opacity: 0.25
+    - _StartTime: 0
+    - _Wave_Amplitude: 0.15
+    - _Wave_Frequency_X: 3
+    - _Wave_Frequency_X2: 1.5
+    - _Wave_Frequency_Z: 2
+    - _Wave_Frequency_Z2: 1
+    - _Wave_Speed_1: 2
+    - _Wave_Speed_2: 1.5
+    m_Colors:
+    - _Default_Foam_Color: {r: 0.764151, g: 0.764151, b: 0.764151, a: 1}
+    - _Depth_Color: {r: 0.02352941, g: 0.23137257, b: 0.43921566, a: 1}
+    - _Intersection_Color: {r: 1, g: 1, b: 1, a: 1}
+    - _RippleCenterWS: {r: 0, g: 0, b: 0, a: 0}
+    - _RippleData0: {r: 0, g: 0, b: -1, a: 0}
+    - _RippleData1: {r: 0, g: 0, b: -1, a: 0}
+    - _RippleData2: {r: 0, g: 0, b: -1, a: 0}
+    - _RippleData3: {r: 0, g: 0, b: -1, a: 0}
+    - _RippleData4: {r: 0, g: 0, b: -1, a: 0}
+    - _RippleData5: {r: 0, g: 0, b: -1, a: 0}
+    - _RippleData6: {r: 0, g: 0, b: -1, a: 0}
+    - _RippleData7: {r: 0, g: 0, b: -1, a: 0}
+    - _RippleData8: {r: 0, g: 0, b: -1, a: 0}
+    - _RippleData9: {r: 0, g: 0, b: -1, a: 0}
+    - _Shallow_Color: {r: 0.25098038, g: 0.8627451, b: 0.7960784, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
