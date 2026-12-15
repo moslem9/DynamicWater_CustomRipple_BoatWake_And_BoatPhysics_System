@@ -8,7 +8,7 @@ The project combines Shader Graph, custom HLSL functions, and C# scripts to crea
 
 A 1:32-minute gameplay demonstration is available:
 
-https://youtu.be/_Vxwkyymu0g
+https://youtu.be/WSrlVZmYpX8
 
 
 ## Features
